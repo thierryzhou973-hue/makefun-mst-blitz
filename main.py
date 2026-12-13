@@ -1,4 +1,4 @@
-import glob,os,sys
+import glob,os
 f=glob.glob('/input/*')[0]
 d=list(map(int,open(f,'rb').read().split()))
 n,m=d[0],d[1];p=list(range(n));r=[0]*n
